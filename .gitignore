@@ -47,3 +47,9 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# data: PLFS microdata is downloaded from MoSPI under its terms of use (see 01_data_raw/README.md)
+01_data_raw/*
+!01_data_raw/README.md
+02_data_clean/*
+!02_data_clean/.gitkeep
